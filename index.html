@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>I chorak mashq testi</title>
+<meta name="claude:search" content="Onlayn test sayti: 11-sinf Professional IT Development kursi, I chorak mashq testi. Foydalanuvchi ism-familiyasini yozib, A yoki B variantni tanlaydi, 25 ta test savoliga javob beradi, yakunda ball, o’tdi yoki o’ta olmadi natijasini va har bir savolning to’g’ri-noto’g’ri tahlilini ko’radi. Quiz va imtihon simulyatori.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <section id="start" class="card">
+    <p class="kicker">Muhammad al-Xorazmiy vorislari · I chorak</p>
+    <h1>Professional IT Development: mashq testi</h1>
+    <p class="muted">11-sinf. 25 ta test savoli, har biri 3 ball. Vaqt: 50 daqiqa. O’tish bali: 60. Savollar orasida oldinga va orqaga o’tish mumkin.</p>
+    <label for="name" class="lbl">Ism va familiyangiz</label>
+    <input id="name" type="text" autocomplete="name" placeholder="Masalan: Ali Valiyev">
+    <p class="lbl">Variantni tanlang</p>
+    <div class="variants">
+      <button type="button" class="variant" data-v="A"><strong>A variant</strong><span>25 ta savol</span></button>
+      <button type="button" class="variant" data-v="B"><strong>B variant</strong><span>25 ta savol</span></button>
+    </div>
+    <button id="startBtn" type="button" class="btn primary" disabled>Testni boshlash →</button>
+  </section>
+
+  <section id="quiz" class="hidden">
+    <div class="top">
+      <div><div id="qName" class="who"></div><div id="answered" class="muted small"></div></div>
+      <div class="topr"><span id="timer" class="timer">50:00</span><button id="finishBtn" type="button" class="btn danger">Yakunlash</button></div>
+    </div>
+    <div class="card">
+      <p id="qCount" class="kicker"></p>
+      <h2 id="qText"></h2>
+      <div id="opts" class="opts"></div>
+      <div class="nav">
+        <button id="prevBtn" type="button" class="btn">← Oldingi</button>
+        <button id="nextBtn" type="button" class="btn primary">Keyingi →</button>
+      </div>
+    </div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="result" class="hidden">
+    <div id="verdict" class="verdict"><h2 id="vTitle"></h2><p id="vSub"></p></div>
+    <div id="stats" class="stats"></div>
+    <p class="muted small" id="note"></p>
+    <div class="filters">
+      <button type="button" class="chip active" data-f="all">Hammasi</button>
+      <button type="button" class="chip" data-f="ok">To’g’ri</button>
+      <button type="button" class="chip" data-f="bad">Noto’g’ri</button>
+    </div>
+    <div id="list"></div>
+    <button id="againBtn" type="button" class="btn primary">Qaytadan boshlash</button>
+  </section>
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="dialog">
+    <p id="modalText"></p>
+    <div class="row">
+      <button id="modalNo" type="button" class="btn">Davom etish</button>
+      <button id="modalYes" type="button" class="btn danger">Yakunlash</button>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
